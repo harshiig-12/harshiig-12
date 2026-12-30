@@ -27,7 +27,7 @@ I'm a second-year B.Tech CSE student (AI & ML track) working toward becoming a *
 <td width="50%" valign="top">
 
 **🔭 What I'm focused on**
-- Full stack development with React and Node.js
+- Full stack development with React, Node.js and Firebase
 - Native desktop applications in C++ and Qt
 - Clean, creative, responsive front-end work
 - Strengthening my algorithms and problem solving
@@ -52,7 +52,7 @@ I'm a second-year B.Tech CSE student (AI & ML track) working toward becoming a *
 
 <img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css&perline=6" alt="Languages" />
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=react,nodejs,tailwind,qt&perline=4" alt="Frameworks" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,tailwind,firebase,qt&perline=5" alt="Frameworks" />
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=sqlite,cmake,git,github,linux,vercel&perline=6" alt="Tools" />
 
@@ -65,6 +65,22 @@ I'm a second-year B.Tech CSE student (AI & ML track) working toward becoming a *
 ### 🔨 In Progress
 
 <table>
+<tr>
+<td valign="top">
+
+#### 🌍 [RaahiGo](https://github.com/harshiig-12/RaahiGo) &nbsp; ![In Progress](https://img.shields.io/badge/status-in%20progress-f59e0b?style=flat-square)
+
+**A web platform for finding travel partners and planning trips for everyone.**
+
+Connect with like-minded travelers, coordinate itineraries and plan journeys together through a seamless web app powered by Firebase for real-time updates and authentication.
+
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+</td>
+</tr>
 <tr>
 <td valign="top">
 
@@ -103,27 +119,6 @@ A team-built Java desktop application that manages clinic appointments, queue to
 </tr>
 </table>
 
-### 🗓️ Up Next
-
-<table>
-<tr>
-<td valign="top">
-
-#### 🧩 [EduGrid](https://github.com/harshiig-12/EduGrid) &nbsp; ![Planned](https://img.shields.io/badge/status-planned-6366f1?style=flat-square)
-
-**Conflict-free scheduling with graph coloring and backtracking.**
-
-A planned algorithm-driven scheduler in C with a React front end, so conflict-free timetables are easy to view and manage.
-
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-</td>
-</tr>
-</table>
-
 <!-- TIP: Add a screenshot or demo GIF under each project, e.g. <img src="assets/spendiq-demo.gif" width="100%"/> -->
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24,30&height=2" width="100%"/>
@@ -132,8 +127,8 @@ A planned algorithm-driven scheduler in C with a React front end, so conflict-fr
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=harshiig-12&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshiig-12&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=harshiig-12&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=harshiig-12&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
 
 <h3 align="center">🔥 Contribution Streak</h3>
 
