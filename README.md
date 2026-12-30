@@ -1,44 +1,71 @@
-<!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="assets/hero.svg" alt="Harshal Garg - Aspiring Full Stack Developer" width="100%"/>
+<img src="assets/board.svg" width="100%" alt="Harshal Garg, destination: full stack developer"/>
 
-<a href="https://github.com/harshiig-12">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Full+Stack+Web+Apps+%F0%9F%9A%80;Crafting+Native+C%2B%2B+%2F+Qt+Tools+%E2%9A%99%EF%B8%8F;B.Tech+CSE+(AI+%26+ML)+%40+2nd+Year+%F0%9F%8E%93;Open+to+Internships+%26+Collabs+%F0%9F%A4%9D" alt="Typing SVG" />
-</a>
-
-<img src="assets/marquee.svg" alt="Skills" width="100%"/>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=harshiig-12&label=PROFILE%20VIEWS&color=8b5cf6&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/harshiig-12?style=for-the-badge&logo=github&color=6d28d9)
-![Open to Work](https://img.shields.io/badge/OPEN%20TO%20WORK-22c55e?style=for-the-badge&logo=statuspage&logoColor=white)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshalg12/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshalgarg1277@gmail.com)
+**[LinkedIn](https://www.linkedin.com/in/harshalg12/)**  |  **[Email](mailto:harshalgarg1277@gmail.com)**  |  **[Repositories](https://github.com/harshiig-12?tab=repositories)**
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24,30&height=2" width="100%"/>
+### 📢 Attention passengers
 
-## `> whoami`
+I’m Harshal, a second-year B.Tech CSE student (AI & ML). I build the whole journey: the logic underneath, the data behind it and the screen you actually touch. I learn by shipping, and I care how software *feels* as much as how it runs.
 
-```json
-{
-  "name": "Harshal Garg",
-  "role": "Aspiring Full Stack Developer",
-  "education": "B.Tech CSE (AI & ML Track) — 2nd Year",
-  "philosophy": "Care as much about how software feels as how it runs.",
-  "currentFocus": [
-    "Full stack web apps with React, Node.js & Firebase",
-    "Native desktop software in C++ & Qt",
-    "Clean, creative, responsive front-end UI",
-    "Algorithms & problem solving"
-  ],
-  "openFor": [
-    "Internships",
-    "Freelance portfolios, landing pages & interactive UIs",
-    "Open-source & product collaborations"
-  ]
-}
+<img src="assets/route.svg" width="100%" alt="Project route map"/>
+
+Tap a station to get off there.
+
+<details open>
+<summary><b>🟡 RaahiGo</b>: find your travel people (being built)</summary>
+<br/>
+
+A web platform for finding travel partners and planning trips together, with real-time updates and sign-in through Firebase.
+
+`React` `Firebase` `Tailwind` `JavaScript`  →  [Visit the repo](https://github.com/harshiig-12/RaahiGo)
+</details>
+
+<details>
+<summary><b>🟡 SpendIQ</b>: where did the money go? (being built)</summary>
+<br/>
+
+A native desktop expense tracker and budgeter with a fast Qt interface and a local database.
+
+`C++` `Qt6` `SQLite` `CMake`  →  [Visit the repo](https://github.com/harshiig-12/SpendIQ)
+</details>
+
+<details>
+<summary><b>🟢 MediQueue</b>: no more chaos at the clinic counter (arrived)</summary>
+<br/>
+
+A team-built outpatient appointment, token and billing system with a layered architecture, multithreading and byte-stream backup.
+
+`Java` `JDBC` `SQLite`  →  [Visit the repo](https://github.com/harshiig-12/MediQueue)
+</details>
+
+<details>
+<summary><b>⚪ EduGrid</b>: graph coloring meets the classroom (planned)</summary>
+<br/>
+
+Next on the track: graph coloring and backtracking in C, with a React front end.
+</details>
+
+### 🧳 What’s in my luggage
+
+| Coach | Packed inside |
+|:--|:--|
+| Engine (languages) | C, C++, Java, JavaScript, HTML, CSS |
+| Passenger cars (frameworks) | React, Node.js, Tailwind, Firebase, Qt |
+| Toolbox | SQLite, CMake, Git, GitHub, Linux, Vercel |
+
+### 🛤️ Track record
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=harshiig-12&hide_border=true&background=10204A&stroke=FFB627&ring=FFB627&fire=E5484D&currStreakNum=F7F3E8&sideNums=F7F3E8&currStreakLabel=FFB627&sideLabels=F7F3E8&dates=9FB0DD" alt="Contribution streak"/>
+
+<br/><br/>
+
+<a href="mailto:harshalgarg1277@gmail.com"><img src="assets/ticket.svg" width="100%" alt="Boarding pass: email Harshal"/></a>
+
+<sub>Make it work. Make it right. Make it beautiful.</sub>
+
+</div>
