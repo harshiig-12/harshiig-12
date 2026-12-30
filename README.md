@@ -3,13 +3,17 @@
 
 <img src="assets/hero.svg" alt="Harshal Garg - Aspiring Full Stack Developer" width="100%"/>
 
+<a href="https://github.com/harshiig-12">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Full+Stack+Web+Apps+%F0%9F%9A%80;Crafting+Native+C%2B%2B+%2F+Qt+Tools+%E2%9A%99%EF%B8%8F;B.Tech+CSE+(AI+%26+ML)+%40+2nd+Year+%F0%9F%8E%93;Open+to+Internships+%26+Collabs+%F0%9F%A4%9D" alt="Typing SVG" />
+</a>
+
 <img src="assets/marquee.svg" alt="Skills" width="100%"/>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=harshiig-12&label=Profile%20Views&color=8b5cf6&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=harshiig-12&label=PROFILE%20VIEWS&color=8b5cf6&style=for-the-badge)
 ![Followers](https://img.shields.io/github/followers/harshiig-12?style=for-the-badge&logo=github&color=6d28d9)
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-22c55e?style=for-the-badge&logo=statuspage&logoColor=white)
+![Open to Work](https://img.shields.io/badge/OPEN%20TO%20WORK-22c55e?style=for-the-badge&logo=statuspage&logoColor=white)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshalg12/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshalgarg1277@gmail.com)
@@ -18,145 +22,23 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24,30&height=2" width="100%"/>
 
-## 👨‍💻 About Me
+## `> whoami`
 
-I'm a second-year B.Tech CSE student (AI & ML track) working toward becoming a **full stack developer**. I enjoy the full picture of a product: the logic underneath, the data behind it, and the interface people actually touch. I learn by shipping real projects, and I care as much about how software *feels* as how it runs.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🔭 What I'm focused on**
-- Full stack development with React, Node.js and Firebase
-- Native desktop applications in C++ and Qt
-- Clean, creative, responsive front-end work
-- Strengthening my algorithms and problem solving
-
-</td>
-<td width="50%" valign="top">
-
-**🤝 What I'm looking for**
-- Internship opportunities
-- Freelance projects such as portfolios, landing pages and interactive front-ends
-- Collaboration on interesting products and open source
-
-</td>
-</tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24,30&height=2" width="100%"/>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css&perline=6" alt="Languages" />
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=react,nodejs,tailwind,firebase,qt&perline=5" alt="Frameworks" />
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=sqlite,cmake,git,github,linux,vercel&perline=6" alt="Tools" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24,30&height=2" width="100%"/>
-
-## 🚀 Projects
-
-### 🔨 In Progress
-
-<table>
-<tr>
-<td valign="top">
-
-#### 🌍 [RaahiGo](https://github.com/harshiig-12/RaahiGo) &nbsp; ![In Progress](https://img.shields.io/badge/status-in%20progress-f59e0b?style=flat-square)
-
-**A web platform for finding travel partners and planning trips for everyone.**
-
-Connect with like-minded travelers, coordinate itineraries and plan journeys together through a seamless web app powered by Firebase for real-time updates and authentication.
-
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-#### 💸 [SpendIQ](https://github.com/harshiig-12/SpendIQ) &nbsp; ![In Progress](https://img.shields.io/badge/status-in%20progress-f59e0b?style=flat-square)
-
-**A native desktop expense tracker and budgeter.**
-
-Track spending, set budgets and stay on top of your money through a fast, responsive Qt interface backed by a local database. Actively growing with new features.
-
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Qt6](https://img.shields.io/badge/Qt6-41CD52?style=flat-square&logo=qt&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
-
-</td>
-</tr>
-</table>
-
-### ✅ Completed
-
-<table>
-<tr>
-<td valign="top">
-
-#### 🏥 [MediQueue](https://github.com/harshiig-12/MediQueue) &nbsp; ![Completed](https://img.shields.io/badge/status-completed-22c55e?style=flat-square)
-
-**Outpatient appointment, token and billing system.**
-
-A team-built Java desktop application that manages clinic appointments, queue tokens and billing, with a layered architecture, multithreading and byte-stream data backup.
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JDBC](https://img.shields.io/badge/JDBC-007396?style=flat-square&logo=java&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-</td>
-</tr>
-</table>
-
-<!-- TIP: Add a screenshot or demo GIF under each project, e.g. <img src="assets/spendiq-demo.gif" width="100%"/> -->
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24,30&height=2" width="100%"/>
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=harshiig-12&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=harshiig-12&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
-
-<h3 align="center">🔥 Contribution Streak</h3>
-
-<img src="https://streak-stats.demolab.com?user=harshiig-12&theme=tokyonight&hide_border=true&background=0d1117&stroke=8b5cf6&ring=c084fc&fire=f59e0b&currStreakLabel=c084fc" alt="Contribution streak" />
-
-<h3 align="center">📈 Contribution Calendar</h3>
-
-<img src="https://ghchart.rshah.org/8b5cf6/harshiig-12" width="90%" alt="Contribution calendar" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24,30&height=2" width="100%"/>
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-Have an idea, an internship opening or a project in mind? I'd love to hear from you.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshalg12/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshalgarg1277@gmail.com)
-
-<br/>
-
-<a href="https://github.com/harshiig-12">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1200&color=A78BFA&center=true&vCenter=true&width=520&lines=Make+it+work.;Make+it+right.;Make+it+beautiful.+%E2%9C%A8" alt="Quote" />
-</a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=120&section=footer&animation=twinkling" width="100%"/>
-
-</div>
+```json
+{
+  "name": "Harshal Garg",
+  "role": "Aspiring Full Stack Developer",
+  "education": "B.Tech CSE (AI & ML Track) — 2nd Year",
+  "philosophy": "Care as much about how software feels as how it runs.",
+  "currentFocus": [
+    "Full stack web apps with React, Node.js & Firebase",
+    "Native desktop software in C++ & Qt",
+    "Clean, creative, responsive front-end UI",
+    "Algorithms & problem solving"
+  ],
+  "openFor": [
+    "Internships",
+    "Freelance portfolios, landing pages & interactive UIs",
+    "Open-source & product collaborations"
+  ]
+}
