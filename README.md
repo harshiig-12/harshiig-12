@@ -14,13 +14,13 @@ and I learn by building both.*
 
 Each lit window is a project.
 
-<a href="https://github.com/harshiig-12/RaahiGo"><img src="assets/raahigo.svg" width="100%" alt="RaahiGo"/></a>
+<a href="https://github.com/harshiig-12/RaahiGo"><img src="assets/cabin-raahigo.svg" width="100%" alt="RaahiGo"/></a>
 
-<a href="https://github.com/harshiig-12/SpendIQ"><img src="assets/spendiq.svg" width="100%" alt="SpendIQ"/></a>
+<a href="https://github.com/harshiig-12/SpendIQ"><img src="assets/cabin-spendiq.svg" width="100%" alt="SpendIQ"/></a>
 
-<a href="https://github.com/harshiig-12/MediQueue"><img src="assets/mediqueue.svg" width="100%" alt="MediQueue"/></a>
+<a href="https://github.com/harshiig-12/MediQueue"><img src="assets/cabin-mediqueue.svg" width="100%" alt="MediQueue"/></a>
 
-<img src="assets/edugrid.svg" width="100%" alt="EduGrid, planned"/>
+<img src="assets/cabin-edugrid.svg" width="100%" alt="EduGrid, planned"/>
 
 ### 🎒 In my backpack
 
