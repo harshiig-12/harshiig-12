@@ -4,8 +4,8 @@
 
 <br/><br/>
 
-*I’m a second-year B.Tech CSE student (AI & ML).<br/>
-I like the logic underneath a product as much as the surface people touch,<br/>
+
+*I like the logic underneath a product as much as the surface people touch,<br/>
 and I learn by building both.*
 
 <br/>
@@ -14,13 +14,13 @@ and I learn by building both.*
 
 Each lit window is a project.
 
-<a href="https://github.com/harshiig-12/RaahiGo"><img src="assets/cabin-raahigo.svg" width="100%" alt="RaahiGo"/></a>
+<a href="https://github.com/harshiig-12/RaahiGo"><img src="cabin-raahigo.svg" width="100%" alt="RaahiGo"/></a>
 
-<a href="https://github.com/harshiig-12/SpendIQ"><img src="assets/cabin-spendiq.svg" width="100%" alt="SpendIQ"/></a>
+<a href="https://github.com/harshiig-12/SpendIQ"><img src="cabin-spendiq.svg" width="100%" alt="SpendIQ"/></a>
 
-<a href="https://github.com/harshiig-12/MediQueue"><img src="assets/cabin-mediqueue.svg" width="100%" alt="MediQueue"/></a>
+<a href="https://github.com/harshiig-12/MediQueue"><img src="cabin-mediqueue.svg" width="100%" alt="MediQueue"/></a>
 
-<img src="assets/cabin-edugrid.svg" width="100%" alt="EduGrid, planned"/>
+<img src="cabin-edugrid.svg" width="100%" alt="EduGrid, planned"/>
 
 ### 🎒 In my backpack
 
