@@ -4,8 +4,8 @@
 
 <br/><br/>
 
-*I’m a second-year B.Tech CSE student (AI & ML).<br/>
-I like the logic underneath a product as much as the surface people touch,<br/>
+
+*I like the logic underneath a product as much as the surface people touch,<br/>
 and I learn by building both.*
 
 <br/>
